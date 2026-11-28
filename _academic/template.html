@@ -8,6 +8,7 @@
   <link rel="canonical" href="https://cccyyylll888.github.io$path">
   <link rel="alternate" hreflang="en" href="https://cccyyylll888.github.io$english_path">
   <link rel="alternate" hreflang="zh-CN" href="https://cccyyylll888.github.io$chinese_path">
+  <link rel="alternate" hreflang="fr" href="https://cccyyylll888.github.io$french_path">
   <link rel="alternate" hreflang="x-default" href="https://cccyyylll888.github.io$english_path">
   <meta property="og:type" content="website">
   <meta property="og:title" content="$title - Yuliang Chen">
@@ -16,7 +17,8 @@
   <meta property="og:image" content="https://cccyyylll888.github.io/assets/img/yuliang-chen.jpg">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="/assets/img/yc.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/css/academic.css">
+  <script src="/assets/js/appearance.js?v=1"></script>
+  <link rel="stylesheet" href="/assets/css/academic.css?v=2">
 </head>
 <body>
   <a class="skip-link" href="#main">$skip</a>
@@ -24,6 +26,22 @@
     <div class="masthead-inner">
       <a class="site-title" href="$home_path">$site_title</a>
       <nav aria-label="$navigation">$nav</nav>
+      <div class="header-tools">
+        <details class="language-picker">
+          <summary aria-label="$language_label" title="$language_label"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>$language_short</span><span class="chevron" aria-hidden="true"></span></summary>
+          <ul class="language-options" aria-label="$language_label">$language_links</ul>
+        </details>
+        <label class="theme-picker" title="$theme_label">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <span class="sr-only">$theme_label</span>
+          <select id="theme-select" disabled>
+            <option value="system">$theme_auto</option>
+            <option value="light">$theme_light</option>
+            <option value="dark">$theme_dark</option>
+          </select>
+          <span class="chevron" aria-hidden="true"></span>
+        </label>
+      </div>
     </div>
   </header>
   <div class="site-layout">
