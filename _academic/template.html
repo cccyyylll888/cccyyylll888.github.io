@@ -3,9 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>$title - Yuliang Chen’s Homepage</title>
+  <title>$title - $site_title</title>
   <meta name="description" content="$description">
   <link rel="canonical" href="https://cccyyylll888.github.io$path">
+  <link rel="alternate" hreflang="en" href="https://cccyyylll888.github.io$english_path">
+  <link rel="alternate" hreflang="zh-CN" href="https://cccyyylll888.github.io$chinese_path">
+  <link rel="alternate" hreflang="x-default" href="https://cccyyylll888.github.io$english_path">
   <meta property="og:type" content="website">
   <meta property="og:title" content="$title - Yuliang Chen">
   <meta property="og:description" content="$description">
@@ -19,20 +22,20 @@
   <a class="skip-link" href="#main">$skip</a>
   <header class="masthead">
     <div class="masthead-inner">
-      <a class="site-title" href="/">Yuliang Chen’s Homepage</a>
+      <a class="site-title" href="$home_path">$site_title</a>
       <nav aria-label="$navigation">$nav</nav>
     </div>
   </header>
   <div class="site-layout">
     <aside class="profile" aria-label="$profile_label">
-      <a class="portrait-link" href="/" aria-label="Yuliang Chen — home"><img class="portrait" src="/assets/img/yuliang-chen.jpg" alt="Yuliang Chen speaking at an event" width="180" height="180" fetchpriority="high"></a>
+      <a class="portrait-link" href="$home_path" aria-label="$home_label"><img class="portrait" src="/assets/img/yuliang-chen.jpg" alt="$portrait_alt" width="180" height="180" fetchpriority="high"></a>
       <div class="profile-copy">
         <h2>Yuliang Chen <span lang="zh-CN">陈宇梁</span></h2>
         <p class="bio">$bio</p>
         <ul class="profile-links">
           <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>$location</span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6-10 6Z M6 12v6c4 3 8 3 12 0v-6 M22 9v8"/></svg><a href="https://en.ustc.edu.cn/">$university</a></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/></svg><a href="mailto:cyl2500@mail.ustc.edu.cn">Email</a></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6-10 6Z M6 12v6c4 3 8 3 12 0v-6 M22 9v8"/></svg><a href="$university_url">$university</a></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/></svg><a href="mailto:cyl2500@mail.ustc.edu.cn">$email_label</a></li>
           <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8 5-6 7 6 7 M16 5l6 7-6 7 M14 3l-4 18"/></svg><a href="https://github.com/cccyyylll888">GitHub</a></li>
           <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5Z M14 2v6h5 M8 12h8 M8 16h8"/></svg><a href="/files/CV_of_Yuliang_Chen.pdf">$cv_label</a></li>
         </ul>
@@ -45,7 +48,7 @@
   </div>
   <footer class="site-footer">
     <div class="footer-inner">
-      <p><a href="/sitemap/">$sitemap</a> <span aria-hidden="true">·</span> <a href="mailto:cyl2500@mail.ustc.edu.cn">$contact</a></p>
+      <p><a href="$sitemap_path">$sitemap</a> <span aria-hidden="true">·</span> <a href="mailto:cyl2500@mail.ustc.edu.cn">$contact</a></p>
       <p>© 2026 Yuliang Chen. $footer</p>
       <p>$updated <time datetime="2026-11-28">2026-11-28</time></p>
     </div>
