@@ -47,6 +47,9 @@ the same page in each language. Navigation, home links, and the sitemap preserve
 the selected language. The downloadable PDF is the supplied English CV; the CV
 webpage is available in all three languages.
 
+The miscellany pages are temporarily omitted from navigation and the sitemap.
+Their content and existing URLs are retained while the section is reconsidered.
+
 ## Publication
 
 Commit and push to `master`. The existing GitHub Pages publishing configuration

@@ -14,6 +14,7 @@ PAGES = [
     ('sitemap', '/sitemap/', {'en': 'Sitemap', 'zh': '网站地图', 'fr': 'Plan du site'}),
 ]
 LANGUAGES = {'en': ('en', 'English'), 'zh': ('zh-CN', '中文'), 'fr': ('fr', 'Français')}
+NAVIGATION = {'cv', 'research', 'teaching'}
 UI = {
     'en': {
         'site_title': 'Yuliang Chen’s Homepage', 'home_label': 'Yuliang Chen — home',
@@ -64,7 +65,7 @@ def render_page(template, slug, english_path, titles, locale):
         f'<a href="{localized_path(url, locale)}"'
         + (' aria-current="page"' if english_path == url else '')
         + f'>{("简历" if locale == "zh" else "CV") if key == "cv" else labels[locale]}</a>'
-        for key, url, labels in PAGES[1:5]
+        for key, url, labels in PAGES if key in NAVIGATION
     )
     language_links = ''.join(
         f'<li><a href="{localized_path(english_path, key)}" lang="{code}" hreflang="{code}"'
