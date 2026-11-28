@@ -1,6 +1,5 @@
-:root{color-scheme:light;--bg:#fff;--surface:#fff;--text:#494e52;--muted:#62696d;--link:#267a96;--line:#e8e9eb;--footer:#f2f3f3;--hover:#f4f8fa;--control-border:#c8d1d7;--publication:#d7e6eb;--status:#735724}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#191d22;--surface:#20262d;--text:#d8dde2;--muted:#aeb7bf;--link:#79c3df;--line:#353c44;--footer:#15191d;--hover:#2a333d;--control-border:#48525d;--publication:#486b7a;--status:#e6c888}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#191d22;--surface:#20262d;--text:#d8dde2;--muted:#aeb7bf;--link:#79c3df;--line:#353c44;--footer:#15191d;--hover:#2a333d;--control-border:#48525d;--publication:#486b7a;--status:#e6c888}}
+:root{color-scheme:dark;--bg:#191d22;--surface:#20262d;--text:#d8dde2;--muted:#aeb7bf;--link:#79c3df;--line:#353c44;--footer:#15191d;--hover:#2a333d;--control-border:#48525d;--publication:#486b7a;--status:#e6c888}
+:root[data-theme="light"]{color-scheme:light;--bg:#fff;--surface:#fff;--text:#494e52;--muted:#62696d;--link:#267a96;--line:#e8e9eb;--footer:#f2f3f3;--hover:#f4f8fa;--control-border:#c8d1d7;--publication:#d7e6eb;--status:#735724}
 *{box-sizing:border-box}
 html{font-size:18px;scroll-behavior:smooth}
 body{margin:0;color:var(--text);background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue","Microsoft YaHei",sans-serif;line-height:1.6;min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}

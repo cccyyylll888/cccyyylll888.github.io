@@ -25,7 +25,7 @@ UI = {
         'university_url': 'https://en.ustc.edu.cn/', 'email_label': 'Email', 'cv_label': 'CV (PDF)',
         'sitemap': 'Sitemap', 'contact': 'Contact', 'footer': 'Mathematics &amp; machine learning.',
         'updated': 'Last updated:', 'language_label': 'Language', 'theme_label': 'Appearance',
-        'theme_auto': 'System', 'theme_light': 'Light', 'theme_dark': 'Dark',
+        'theme_light': 'Light', 'theme_dark': 'Dark',
     },
     'zh': {
         'site_title': '陈宇梁的主页', 'home_label': '陈宇梁 — 主页',
@@ -37,7 +37,7 @@ UI = {
         'university_url': 'https://www.ustc.edu.cn/', 'email_label': '邮箱', 'cv_label': '英文简历（PDF）',
         'sitemap': '网站地图', 'contact': '联系我', 'footer': '数学与机器学习。',
         'updated': '最近更新：', 'language_label': '语言', 'theme_label': '外观',
-        'theme_auto': '跟随系统', 'theme_light': '浅色', 'theme_dark': '深色',
+        'theme_light': '浅色', 'theme_dark': '深色',
     },
     'fr': {
         'site_title': 'Page de Yuliang Chen', 'home_label': 'Yuliang Chen — accueil',
@@ -49,7 +49,7 @@ UI = {
         'university_url': 'https://en.ustc.edu.cn/', 'email_label': 'E-mail', 'cv_label': 'CV en anglais (PDF)',
         'sitemap': 'Plan du site', 'contact': 'Contact', 'footer': 'Mathématiques et apprentissage automatique.',
         'updated': 'Dernière mise à jour :', 'language_label': 'Langue', 'theme_label': 'Apparence',
-        'theme_auto': 'Système', 'theme_light': 'Clair', 'theme_dark': 'Sombre',
+        'theme_light': 'Clair', 'theme_dark': 'Sombre',
     },
 }
 

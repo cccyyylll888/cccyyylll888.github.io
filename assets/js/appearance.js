@@ -2,9 +2,8 @@
 (() => {
   'use strict';
   const key = 'yuliang-chen-theme';
-  const valid = value => ['system', 'light', 'dark'].includes(value);
-  const system = window.matchMedia('(prefers-color-scheme: dark)');
-  let preference = 'system';
+  const valid = value => ['light', 'dark'].includes(value);
+  let preference = 'dark';
   let select;
   try {
     const saved = window.localStorage.getItem(key);
@@ -12,19 +11,16 @@
   } catch (_) { /* Storage can be blocked; the switch still works. */ }
 
   function apply() {
-    const theme = preference === 'system' ? (system.matches ? 'dark' : 'light') : preference;
+    const theme = preference;
     document.documentElement.dataset.theme = theme;
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.content = theme === 'dark' ? '#191d22' : '#ffffff';
     if (select) select.value = preference;
   }
   apply();
-  system.addEventListener('change', () => {
-    if (preference === 'system') apply();
-  });
   window.addEventListener('storage', event => {
     if (event.key !== key && event.key !== null) return;
-    preference = valid(event.newValue) ? event.newValue : 'system';
+    preference = valid(event.newValue) ? event.newValue : 'dark';
     apply();
   });
   document.addEventListener('DOMContentLoaded', () => {
@@ -32,7 +28,7 @@
     if (select) {
       select.disabled = false;
       select.addEventListener('change', () => {
-        preference = valid(select.value) ? select.value : 'system';
+        preference = valid(select.value) ? select.value : 'dark';
         apply();
         try { window.localStorage.setItem(key, preference); } catch (_) { /* Optional persistence. */ }
       });

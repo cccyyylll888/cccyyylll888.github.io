@@ -15,8 +15,9 @@ Jekyll theme and its license are retained for the notes archive.
 4. Run `python -m http.server 8765 --bind 127.0.0.1` and open http://127.0.0.1:8765/.
 
 Content and language navigation work without JavaScript. A small local script,
-`assets/js/appearance.js`, handles light/dark/system appearance and remembers the
-choice in local storage. Without JavaScript, appearance follows the system.
+`assets/js/appearance.js`, handles light/dark appearance and remembers the
+choice in local storage. New visitors start in dark mode, independently of their
+system settings. Without JavaScript, the site also uses dark mode.
 No external fonts or package installation are required.
 Commit both the sources and generated HTML. GitHub Pages serves the generated
 pages through the existing Jekyll build; `_academic/` and `scripts/` are excluded.
