@@ -1,43 +1,41 @@
-# 陈宇梁的个人主页
+# Yuliang Chen’s academic homepage
 
-> [cccyyylll888.github.io](https://cccyyylll888.github.io)
+Website: https://cccyyylll888.github.io/
 
-这是我的个人主页源码仓库。
+A responsive academic homepage with a portrait sidebar and simple navigation,
+visually inspired by [Yinan Bu’s homepage](https://yinanbu.github.io/).
+The new layout and CSS are independently implemented. The existing Beautiful
+Jekyll theme and its license are retained for the notes archive.
 
-我是 **陈宇梁 (Chen Yuliang)**，中国科学技术大学少年班学院 **华罗庚数学英才班** 2025 级本科生，喜欢纯数学、形式化证明 (Lean) 和机器学习。
+## Edit and preview
 
-## 仓库内容
+1. Edit page content in `_academic/` and the shared shell in `_academic/template.html`.
+2. Edit `assets/css/academic.css` to change the appearance.
+3. Run `python scripts/build_academic.py` to regenerate the seven static pages.
+4. Run `python -m http.server 8765 --bind 127.0.0.1` and open http://127.0.0.1:8765/.
 
-```
-.
-├── _config.yml      # 站点配置（标题、导航、社交链接、配色）
-├── index.md         # 首页：自我介绍 + 教育背景 + 项目 + 获奖
-├── aboutme.md       # 「关于我」页面
-├── _posts/          # 博客文章（暂空）
-├── _layouts/        # 模板布局
-├── _includes/       # 模板局部组件
-└── assets/          # 图片、CSS、JS 静态资源
-```
+The academic pages need no JavaScript, external fonts, or package installation.
+Commit both the sources and generated HTML. GitHub Pages serves the generated
+pages through the existing Jekyll build; `_academic/` and `scripts/` are excluded.
+To preview legacy blog posts and redirects locally, use `bundle exec jekyll serve`.
 
-## 本地预览
+## Content and assets
 
-如果你想 clone 下来在本地预览（需要 Ruby 环境）：
+- `_academic/about.html`: English introduction and highlights.
+- `_academic/zh.html`: Chinese introduction, education, and highlights.
+- `_academic/research.html`: manuscript status and research experience.
+- `_academic/cv.html`: education, awards, skills, and CV download.
+- `_academic/teaching.html`: Lean reading group from the previous website.
+- `_academic/miscellany.html`: football and the notes archive.
+- `files/CV_of_Yuliang_Chen.pdf`: supplied CV, including original contact details.
+- `assets/img/yuliang-chen.jpg`: supplied portrait, displayed with a CSS crop.
 
-```bash
-git clone https://github.com/cccyyylll888/cccyyylll888.github.io.git
-cd cccyyylll888.github.io
-bundle install
-bundle exec jekyll serve
-# 浏览器打开 http://localhost:4000
-```
+Research, education, and awards follow the supplied CV. The Hua Luogeng Class and
+Lean teaching information are retained from the previous website. The manuscript
+is explicitly marked as under major revision, not accepted. Older English,
+Chinese about-me, and French entry points redirect to the updated pages.
 
-更省事的方式是直接推到 GitHub，由 GitHub Pages 自动构建部署。
+## Publication
 
-## 联系我
-
-- 📧 [cyl2500@mail.ustc.edu.cn](mailto:cyl2500@mail.ustc.edu.cn)
-- 💻 [github.com/cccyyylll888](https://github.com/cccyyylll888)
-
-## 致谢
-
-本站基于 [Beautiful Jekyll](https://beautifuljekyll.com/) 主题构建，感谢 [Dean Attali](https://deanattali.com) 维护这个优秀的模板。原模板使用 MIT License，详见 [LICENSE](LICENSE)。
+Commit and push to `master`. The existing GitHub Pages publishing configuration
+builds the site. Git history retains the earlier homepage for recovery.

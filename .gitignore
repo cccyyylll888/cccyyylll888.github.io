@@ -10,4 +10,8 @@ ehthumbs.db
 
 Gemfile.lock
 
+# Local visual review only
+cv-review.png
+__pycache__/
+
 beautiful-jekyll-theme-*.gem
